@@ -1,0 +1,33 @@
+<svg width="900" height="28" viewBox="0 0 900 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
+  <defs>
+    <linearGradient id="fadeMaskGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="16%" stop-color="#ffffff"/>
+      <stop offset="84%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="edgeFade">
+      <rect width="900" height="28" fill="url(#fadeMaskGrad)"/>
+    </mask>
+  </defs>
+  <style>
+    .d1 { animation: flowL 14s linear infinite; }
+    .d2 { animation: flowR 20s linear infinite; }
+    @keyframes flowL {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-450px); }
+    }
+    @keyframes flowR {
+      from { transform: translateX(-450px); }
+      to { transform: translateX(0px); }
+    }
+  </style>
+  <g mask="url(#edgeFade)">
+    <g class="d1">
+      <path d="M 0 14 Q 112.5 5 225 14 T 450 14 T 675 14 T 900 14 T 1125 14 T 1350 14" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.1" fill="none"/>
+    </g>
+    <g class="d2">
+      <path d="M 0 14 Q 112.5 22 225 14 T 450 14 T 675 14 T 900 14 T 1125 14 T 1350 14" stroke="#0284c7" stroke-opacity="0.32" stroke-width="0.9" fill="none"/>
+    </g>
+  </g>
+</svg>

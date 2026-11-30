@@ -1,0 +1,160 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minimalist Ink &amp; Ocean Flow Header">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fcff"/>
+      <stop offset="55%" stop-color="#f1f8fd"/>
+      <stop offset="100%" stop-color="#e8f4fc"/>
+    </linearGradient>
+
+    <radialGradient id="inkGlow1" cx="22%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#bae6fd" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#f8fcff" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="inkGlow2" cx="84%" cy="72%" r="46%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f8fcff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="waveBack" x1="0" y1="0" x2="1800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.34"/>
+      <stop offset="25%" stop-color="#bae6fd" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.34"/>
+      <stop offset="75%" stop-color="#bae6fd" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <linearGradient id="waveMid" x1="0" y1="0" x2="1800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="waveFront" x1="0" y1="155" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonStroke" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="24%" stop-color="#0369a1" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.62"/>
+      <stop offset="82%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonSoft" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0369a1" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0284c7" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="899" height="229" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .flow-slow {
+      animation: driftLeft 26s linear infinite;
+    }
+    .flow-mid {
+      animation: driftRight 20s linear infinite;
+    }
+    .flow-fast {
+      animation: driftLeft 15s linear infinite;
+    }
+    .ribbon-flow {
+      animation: driftLeft 18s linear infinite;
+    }
+    .ribbon-flow-alt {
+      animation: driftRight 24s linear infinite;
+    }
+    .pulse-dot {
+      animation: pulse 3.2s ease-in-out infinite;
+    }
+    @keyframes driftLeft {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-900px); }
+    }
+    @keyframes driftRight {
+      from { transform: translateX(-900px); }
+      to { transform: translateX(0px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 3px;
+      fill: #0369a1;
+      opacity: 0.8;
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+      font-size: 36px;
+      font-weight: 500;
+      letter-spacing: -0.6px;
+      fill: #0c1b2e;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      fill: #475569;
+    }
+    .status {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      fill: #0369a1;
+      opacity: 0.82;
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Porcelain Mist Surface -->
+    <rect width="900" height="230" fill="url(#bgLight)"/>
+    <rect width="900" height="230" fill="url(#inkGlow1)"/>
+    <rect width="900" height="230" fill="url(#inkGlow2)"/>
+
+    <!-- Layered Flowing Ocean / Ink Waves -->
+    <g class="flow-slow">
+      <path d="M 0 156 Q 225 124 450 156 T 900 156 T 1350 156 T 1800 156 L 1800 240 L 0 240 Z" fill="url(#waveBack)"/>
+    </g>
+
+    <g class="flow-mid">
+      <path d="M 0 172 Q 225 144 450 172 T 900 172 T 1350 172 T 1800 172 L 1800 240 L 0 240 Z" fill="url(#waveMid)"/>
+    </g>
+
+    <g class="flow-fast">
+      <path d="M 0 190 Q 225 170 450 190 T 900 190 T 1350 190 T 1800 190 L 1800 240 L 0 240 Z" fill="url(#waveFront)"/>
+    </g>
+
+    <!-- Delicate Silk Ink Ribbons -->
+    <g class="ribbon-flow-alt">
+      <path d="M 0 152 Q 225 122 450 152 T 900 152 T 1350 152 T 1800 152" stroke="url(#ribbonSoft)" stroke-width="1" fill="none"/>
+    </g>
+    <g class="ribbon-flow">
+      <path d="M 0 174 Q 225 150 450 174 T 900 174 T 1350 174 T 1800 174" stroke="url(#ribbonStroke)" stroke-width="1.3" fill="none"/>
+    </g>
+
+    <!-- Minimalist Typography -->
+    <text x="56" y="62" class="eyebrow">DATA ENGINEER · BIG DATA &amp; STREAMING</text>
+    <text x="56" y="106" class="title">Hi, I'm Quoc Dat</text>
+    <text x="332" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0369a1" opacity="0.72">@quocdata0602</text>
+    <text x="56" y="134" class="subtitle">Designing scalable ETL/ELT pipelines and real-time data systems.</text>
+
+    <!-- Quiet Status Indicator -->
+    <circle cx="62" cy="186" r="3.5" fill="#0284c7" class="pulse-dot"/>
+    <text x="74" y="190" class="status">Open for Data Engineer Intern / Fresher opportunities</text>
+  </g>
+
+  <!-- Subtle Card Border -->
+  <rect x="0.5" y="0.5" width="899" height="229" rx="16" stroke="#0284c7" stroke-opacity="0.15" fill="none"/>
+</svg>
