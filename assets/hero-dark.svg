@@ -153,8 +153,7 @@
 
     <!-- Minimalist Typography -->
     <text x="56" y="62" class="eyebrow">DATA ENGINEER · BIG DATA &amp; STREAMING</text>
-    <text x="56" y="106" class="title">Hi, I'm Quoc Dat</text>
-    <text x="332" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7dd3fc" opacity="0.65">@quocdata0602</text>
+    <text x="56" y="106" class="title">Hi, I'm Quoc Data<tspan dx="14" dy="-2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" letter-spacing="0" fill="#7dd3fc" opacity="0.65">@quocdata0602</tspan></text>
     <text x="56" y="134" class="subtitle">Designing scalable ETL/ELT pipelines and real-time data systems.</text>
 
     <!-- Quiet Status Indicator -->
